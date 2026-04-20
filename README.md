@@ -1,3 +1,5 @@
+![AutoSE7EN](./autose7en-banner.jpg)
+
 # AutoSE7EN
 
 > Autonomous agent infrastructure. A mesh of 7 specialized AI agents powered by Claude, orchestrating on-chain actions.
